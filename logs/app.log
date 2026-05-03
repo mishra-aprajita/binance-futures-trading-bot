@@ -1,0 +1,38 @@
+2026-05-03 10:35:14 | INFO     | httpx | HTTP Request: GET https://testnet.binancefuture.com/fapi/v1/ping "HTTP/1.1 200 OK"
+2026-05-03 10:35:14 | INFO     | bot.orders | Submitting BUY MARKET order — symbol=BTCUSDT qty=0.001 price=None
+2026-05-03 10:35:14 | INFO     | bot.client | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-05-03 10:35:15 | INFO     | httpx | HTTP Request: POST https://testnet.binancefuture.com/fapi/v1/order "HTTP/1.1 401 Unauthorized"
+2026-05-03 10:35:15 | ERROR    | bot.client | Binance API error -2014: API-key format invalid.
+2026-05-03 10:35:15 | ERROR    | bot.orders | Failed to place order: API-key format invalid. (Binance error code: -2014) [HTTP 401]
+Traceback (most recent call last):
+  File "/Users/aprajitamishra/Downloads/ python_intern/bot/orders.py", line 136, in place_order
+    response = client.place_order(params)
+  File "/Users/aprajitamishra/Downloads/ python_intern/bot/client.py", line 124, in place_order
+    response = self._post(ORDER_ENDPOINT, params)
+  File "/Users/aprajitamishra/Downloads/ python_intern/bot/client.py", line 175, in _post
+    return self._handle_response(resp)
+  File "/Users/aprajitamishra/Downloads/ python_intern/bot/client.py", line 190, in _handle_response
+    raise BinanceAPIError(msg, code=code, http_status=response.status_code)
+bot.client.BinanceAPIError: API-key format invalid. (Binance error code: -2014) [HTTP 401]
+2026-05-03 10:37:22 | INFO     | httpx | HTTP Request: GET https://testnet.binancefuture.com/fapi/v1/ping "HTTP/1.1 200 OK"
+2026-05-03 10:37:22 | INFO     | bot.orders | Submitting BUY MARKET order — symbol=BTCUSDT qty=0.001 price=None
+2026-05-03 10:37:22 | INFO     | bot.client | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-05-03 10:37:22 | INFO     | httpx | HTTP Request: POST https://testnet.binancefuture.com/fapi/v1/order "HTTP/1.1 401 Unauthorized"
+2026-05-03 10:37:22 | ERROR    | bot.client | Binance API error -2014: API-key format invalid.
+2026-05-03 10:37:22 | ERROR    | bot.orders | Failed to place order: API-key format invalid. (Binance error code: -2014) [HTTP 401]
+Traceback (most recent call last):
+  File "/Users/aprajitamishra/Downloads/ python_intern/bot/orders.py", line 136, in place_order
+    response = client.place_order(params)
+  File "/Users/aprajitamishra/Downloads/ python_intern/bot/client.py", line 124, in place_order
+    response = self._post(ORDER_ENDPOINT, params)
+  File "/Users/aprajitamishra/Downloads/ python_intern/bot/client.py", line 175, in _post
+    return self._handle_response(resp)
+  File "/Users/aprajitamishra/Downloads/ python_intern/bot/client.py", line 190, in _handle_response
+    raise BinanceAPIError(msg, code=code, http_status=response.status_code)
+bot.client.BinanceAPIError: API-key format invalid. (Binance error code: -2014) [HTTP 401]
+2026-05-03 10:47:05 | INFO     | httpx | HTTP Request: GET https://testnet.binancefuture.com/fapi/v1/ping "HTTP/1.1 200 OK"
+2026-05-03 10:47:05 | INFO     | bot.orders | Submitting BUY MARKET order — symbol=BTCUSDT qty=0.001 price=None
+2026-05-03 10:47:05 | INFO     | bot.client | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-05-03 10:47:05 | INFO     | httpx | HTTP Request: POST https://testnet.binancefuture.com/fapi/v1/order "HTTP/1.1 200 OK"
+2026-05-03 10:47:05 | INFO     | bot.client | Order response: {'orderId': 13102015689, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'NkGRbglyMqXASGDxHVGATv', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1777785425596}
+2026-05-03 10:47:05 | INFO     | bot.orders | Order placed successfully — orderId=13102015689 status=NEW
